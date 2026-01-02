@@ -17,8 +17,8 @@ public class AuthService
     {
         var user = _userRepository.GetByUsername(username);
         if (user is null) return null;
-        var hash = HashHelper.Sha256(password);
-        return user.PasswordHash.Equals(hash, StringComparison.OrdinalIgnoreCase) ? user : null;
+        return user.PasswordHash == password ?
+            user : null;
     }
 }
 

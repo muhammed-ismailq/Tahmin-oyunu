@@ -17,255 +17,276 @@ partial class MainForm
 
     private void InitializeComponent()
     {
-        this.lblUser = new System.Windows.Forms.Label();
-        this.grpDifficulty = new System.Windows.Forms.GroupBox();
-        this.radio5 = new System.Windows.Forms.RadioButton();
-        this.radio4 = new System.Windows.Forms.RadioButton();
-        this.radio3 = new System.Windows.Forms.RadioButton();
-        this.lblSecret = new System.Windows.Forms.Label();
-        this.txtGuess = new System.Windows.Forms.TextBox();
-        this.btnSubmit = new System.Windows.Forms.Button();
-        this.panelKeypad = new System.Windows.Forms.FlowLayoutPanel();
-        this.btnBack = new System.Windows.Forms.Button();
-        this.btnClear = new System.Windows.Forms.Button();
-        this.panelFeedback = new System.Windows.Forms.FlowLayoutPanel();
-        this.listScores = new System.Windows.Forms.ListView();
-        this.colUser = new System.Windows.Forms.ColumnHeader();
-        this.colScore = new System.Windows.Forms.ColumnHeader();
-        this.colTime = new System.Windows.Forms.ColumnHeader();
-        this.lblTop = new System.Windows.Forms.Label();
-        this.lblLegend = new System.Windows.Forms.Label();
-        this.grpDifficulty.SuspendLayout();
-        this.SuspendLayout();
+        lblUser = new Label();
+        grpDifficulty = new GroupBox();
+        radio5 = new RadioButton();
+        radio4 = new RadioButton();
+        radio3 = new RadioButton();
+        lblSecret = new Label();
+        txtGuess = new TextBox();
+        btnSubmit = new Button();
+        panelKeypad = new FlowLayoutPanel();
+        btnBack = new Button();
+        btnClear = new Button();
+        panelFeedback = new FlowLayoutPanel();
+        listScores = new ListView();
+        colUser = new ColumnHeader();
+        colScore = new ColumnHeader();
+        colTime = new ColumnHeader();
+        lblTop = new Label();
+        lblLegend = new Label();
+        klaviye1 = new Button();
+        grpDifficulty.SuspendLayout();
+        panelKeypad.SuspendLayout();
+        SuspendLayout();
         // 
         // lblUser
         // 
-        this.lblUser.AutoSize = true;
-        this.lblUser.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-        this.lblUser.Location = new System.Drawing.Point(12, 9);
-        this.lblUser.Name = "lblUser";
-        this.lblUser.Size = new System.Drawing.Size(72, 19);
-        this.lblUser.TabIndex = 0;
-        this.lblUser.Text = "Oyuncu:";
+        lblUser.AutoSize = true;
+        lblUser.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+        lblUser.Location = new Point(14, 12);
+        lblUser.Name = "lblUser";
+        lblUser.Size = new Size(75, 23);
+        lblUser.TabIndex = 0;
+        lblUser.Text = "Oyuncu:";
         // 
         // grpDifficulty
         // 
-        this.grpDifficulty.Controls.Add(this.radio5);
-        this.grpDifficulty.Controls.Add(this.radio4);
-        this.grpDifficulty.Controls.Add(this.radio3);
-        this.grpDifficulty.Location = new System.Drawing.Point(12, 40);
-        this.grpDifficulty.Name = "grpDifficulty";
-        this.grpDifficulty.Size = new System.Drawing.Size(200, 55);
-        this.grpDifficulty.TabIndex = 1;
-        this.grpDifficulty.TabStop = false;
-        this.grpDifficulty.Text = "Zorluk";
+        grpDifficulty.Controls.Add(radio5);
+        grpDifficulty.Controls.Add(radio4);
+        grpDifficulty.Controls.Add(radio3);
+        grpDifficulty.Location = new Point(14, 53);
+        grpDifficulty.Margin = new Padding(3, 4, 3, 4);
+        grpDifficulty.Name = "grpDifficulty";
+        grpDifficulty.Padding = new Padding(3, 4, 3, 4);
+        grpDifficulty.Size = new Size(229, 73);
+        grpDifficulty.TabIndex = 1;
+        grpDifficulty.TabStop = false;
+        grpDifficulty.Text = "Zorluk";
         // 
         // radio5
         // 
-        this.radio5.AutoSize = true;
-        this.radio5.Location = new System.Drawing.Point(138, 22);
-        this.radio5.Name = "radio5";
-        this.radio5.Size = new System.Drawing.Size(52, 19);
-        this.radio5.TabIndex = 2;
-        this.radio5.TabStop = true;
-        this.radio5.Text = "5 hane";
-        this.radio5.UseVisualStyleBackColor = true;
-        this.radio5.CheckedChanged += new System.EventHandler(this.DifficultyChanged);
+        radio5.AutoSize = true;
+        radio5.Location = new Point(158, 29);
+        radio5.Margin = new Padding(3, 4, 3, 4);
+        radio5.Name = "radio5";
+        radio5.Size = new Size(74, 24);
+        radio5.TabIndex = 2;
+        radio5.TabStop = true;
+        radio5.Text = "5 hane";
+        radio5.UseVisualStyleBackColor = true;
+        radio5.CheckedChanged += DifficultyChanged;
         // 
         // radio4
         // 
-        this.radio4.AutoSize = true;
-        this.radio4.Location = new System.Drawing.Point(74, 22);
-        this.radio4.Name = "radio4";
-        this.radio4.Size = new System.Drawing.Size(52, 19);
-        this.radio4.TabIndex = 1;
-        this.radio4.TabStop = true;
-        this.radio4.Text = "4 hane";
-        this.radio4.UseVisualStyleBackColor = true;
-        this.radio4.CheckedChanged += new System.EventHandler(this.DifficultyChanged);
+        radio4.AutoSize = true;
+        radio4.Location = new Point(85, 29);
+        radio4.Margin = new Padding(3, 4, 3, 4);
+        radio4.Name = "radio4";
+        radio4.Size = new Size(74, 24);
+        radio4.TabIndex = 1;
+        radio4.TabStop = true;
+        radio4.Text = "4 hane";
+        radio4.UseVisualStyleBackColor = true;
+        radio4.CheckedChanged += DifficultyChanged;
         // 
         // radio3
         // 
-        this.radio3.AutoSize = true;
-        this.radio3.Location = new System.Drawing.Point(10, 22);
-        this.radio3.Name = "radio3";
-        this.radio3.Size = new System.Drawing.Size(52, 19);
-        this.radio3.TabIndex = 0;
-        this.radio3.TabStop = true;
-        this.radio3.Text = "3 hane";
-        this.radio3.UseVisualStyleBackColor = true;
-        this.radio3.CheckedChanged += new System.EventHandler(this.DifficultyChanged);
+        radio3.AutoSize = true;
+        radio3.Location = new Point(11, 29);
+        radio3.Margin = new Padding(3, 4, 3, 4);
+        radio3.Name = "radio3";
+        radio3.Size = new Size(74, 24);
+        radio3.TabIndex = 0;
+        radio3.TabStop = true;
+        radio3.Text = "3 hane";
+        radio3.UseVisualStyleBackColor = true;
+        radio3.CheckedChanged += DifficultyChanged;
         // 
         // lblSecret
         // 
-        this.lblSecret.AutoSize = true;
-        this.lblSecret.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-        this.lblSecret.Location = new System.Drawing.Point(12, 108);
-        this.lblSecret.Name = "lblSecret";
-        this.lblSecret.Size = new System.Drawing.Size(72, 19);
-        this.lblSecret.TabIndex = 2;
-        this.lblSecret.Text = "Hedef: ---";
+        lblSecret.AutoSize = true;
+        lblSecret.Font = new Font("Segoe UI", 10F);
+        lblSecret.Location = new Point(14, 144);
+        lblSecret.Name = "lblSecret";
+        lblSecret.Size = new Size(85, 23);
+        lblSecret.TabIndex = 2;
+        lblSecret.Text = "Hedef: ---";
         // 
         // txtGuess
         // 
-        this.txtGuess.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-        this.txtGuess.Location = new System.Drawing.Point(12, 135);
-        this.txtGuess.MaxLength = 5;
-        this.txtGuess.Name = "txtGuess";
-        this.txtGuess.PlaceholderText = "Tahmin";
-        this.txtGuess.ReadOnly = false;
-        this.txtGuess.Size = new System.Drawing.Size(200, 39);
-        this.txtGuess.TabIndex = 3;
-        this.txtGuess.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-        this.txtGuess.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtGuess_KeyPress);
+        txtGuess.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+        txtGuess.Location = new Point(14, 180);
+        txtGuess.Margin = new Padding(3, 4, 3, 4);
+        txtGuess.MaxLength = 5;
+        txtGuess.Name = "txtGuess";
+        txtGuess.PlaceholderText = "Tahmin";
+        txtGuess.Size = new Size(228, 47);
+        txtGuess.TabIndex = 3;
+        txtGuess.TextAlign = HorizontalAlignment.Center;
+        txtGuess.KeyPress += txtGuess_KeyPress;
         // 
         // btnSubmit
         // 
-        this.btnSubmit.BackColor = System.Drawing.Color.MediumSeaGreen;
-        this.btnSubmit.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-        this.btnSubmit.Font = new System.Drawing.Font("Segoe UI Semibold", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-        this.btnSubmit.ForeColor = System.Drawing.Color.White;
-        this.btnSubmit.Location = new System.Drawing.Point(12, 180);
-        this.btnSubmit.Name = "btnSubmit";
-        this.btnSubmit.Size = new System.Drawing.Size(200, 35);
-        this.btnSubmit.TabIndex = 4;
-        this.btnSubmit.Text = "Tahmin Et";
-        this.btnSubmit.UseVisualStyleBackColor = false;
-        this.btnSubmit.Click += new System.EventHandler(this.btnSubmit_Click);
+        btnSubmit.BackColor = Color.MediumSeaGreen;
+        btnSubmit.FlatStyle = FlatStyle.Flat;
+        btnSubmit.Font = new Font("Segoe UI Semibold", 11F, FontStyle.Bold);
+        btnSubmit.ForeColor = Color.White;
+        btnSubmit.Location = new Point(14, 240);
+        btnSubmit.Margin = new Padding(3, 4, 3, 4);
+        btnSubmit.Name = "btnSubmit";
+        btnSubmit.Size = new Size(229, 47);
+        btnSubmit.TabIndex = 4;
+        btnSubmit.Text = "Tahmin Et";
+        btnSubmit.UseVisualStyleBackColor = false;
+        btnSubmit.Click += btnSubmit_Click;
         // 
         // panelKeypad
         // 
-        this.panelKeypad.Location = new System.Drawing.Point(12, 225);
-        this.panelKeypad.Name = "panelKeypad";
-        this.panelKeypad.Size = new System.Drawing.Size(200, 180);
-        this.panelKeypad.TabIndex = 5;
+        panelKeypad.Controls.Add(klaviye1);
+        panelKeypad.Location = new Point(14, 300);
+        panelKeypad.Margin = new Padding(3, 4, 3, 4);
+        panelKeypad.Name = "panelKeypad";
+        panelKeypad.Size = new Size(229, 240);
+        panelKeypad.TabIndex = 5;
         // 
         // btnBack
         // 
-        this.btnBack.Location = new System.Drawing.Point(12, 415);
-        this.btnBack.Name = "btnBack";
-        this.btnBack.Size = new System.Drawing.Size(95, 30);
-        this.btnBack.TabIndex = 6;
-        this.btnBack.Text = "Sil";
-        this.btnBack.UseVisualStyleBackColor = true;
-        this.btnBack.Click += new System.EventHandler(this.btnBack_Click);
+        btnBack.Location = new Point(14, 553);
+        btnBack.Margin = new Padding(3, 4, 3, 4);
+        btnBack.Name = "btnBack";
+        btnBack.Size = new Size(109, 40);
+        btnBack.TabIndex = 6;
+        btnBack.Text = "Sil";
+        btnBack.UseVisualStyleBackColor = true;
+        btnBack.Click += btnBack_Click;
         // 
         // btnClear
         // 
-        this.btnClear.Location = new System.Drawing.Point(117, 415);
-        this.btnClear.Name = "btnClear";
-        this.btnClear.Size = new System.Drawing.Size(95, 30);
-        this.btnClear.TabIndex = 7;
-        this.btnClear.Text = "Temizle";
-        this.btnClear.UseVisualStyleBackColor = true;
-        this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
+        btnClear.Location = new Point(134, 553);
+        btnClear.Margin = new Padding(3, 4, 3, 4);
+        btnClear.Name = "btnClear";
+        btnClear.Size = new Size(109, 40);
+        btnClear.TabIndex = 7;
+        btnClear.Text = "Temizle";
+        btnClear.UseVisualStyleBackColor = true;
+        btnClear.Click += btnClear_Click;
         // 
         // panelFeedback
         // 
-        this.panelFeedback.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-        this.panelFeedback.AutoSize = true;
-        this.panelFeedback.Location = new System.Drawing.Point(230, 40);
-        this.panelFeedback.Name = "panelFeedback";
-        this.panelFeedback.Size = new System.Drawing.Size(250, 50);
-        this.panelFeedback.TabIndex = 8;
+        panelFeedback.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+        panelFeedback.AutoSize = true;
+        panelFeedback.Location = new Point(263, 53);
+        panelFeedback.Margin = new Padding(3, 4, 3, 4);
+        panelFeedback.Name = "panelFeedback";
+        panelFeedback.Size = new Size(286, 67);
+        panelFeedback.TabIndex = 8;
         // 
         // listScores
         // 
-        this.listScores.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] {
-            this.colUser,
-            this.colScore,
-            this.colTime});
-        this.listScores.FullRowSelect = true;
-        this.listScores.GridLines = true;
-        this.listScores.HeaderStyle = System.Windows.Forms.ColumnHeaderStyle.Nonclickable;
-        this.listScores.Location = new System.Drawing.Point(230, 120);
-        this.listScores.Name = "listScores";
-        this.listScores.Size = new System.Drawing.Size(280, 325);
-        this.listScores.TabIndex = 9;
-        this.listScores.UseCompatibleStateImageBehavior = false;
-        this.listScores.View = System.Windows.Forms.View.Details;
+        listScores.Columns.AddRange(new ColumnHeader[] { colUser, colScore, colTime });
+        listScores.FullRowSelect = true;
+        listScores.GridLines = true;
+        listScores.HeaderStyle = ColumnHeaderStyle.Nonclickable;
+        listScores.Location = new Point(263, 160);
+        listScores.Margin = new Padding(3, 4, 3, 4);
+        listScores.Name = "listScores";
+        listScores.Size = new Size(319, 432);
+        listScores.TabIndex = 9;
+        listScores.UseCompatibleStateImageBehavior = false;
+        listScores.View = View.Details;
         // 
         // colUser
         // 
-        this.colUser.Text = "Kullanıcı";
-        this.colUser.Width = 110;
+        colUser.Text = "Kullanıcı";
+        colUser.Width = 110;
         // 
         // colScore
         // 
-        this.colScore.Text = "Puan";
-        this.colScore.Width = 70;
+        colScore.Text = "Puan";
+        colScore.Width = 70;
         // 
         // colTime
         // 
-        this.colTime.Text = "Süre";
-        this.colTime.Width = 80;
+        colTime.Text = "Süre";
+        colTime.Width = 80;
         // 
         // lblTop
         // 
-        this.lblTop.AutoSize = true;
-        this.lblTop.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-        this.lblTop.Location = new System.Drawing.Point(230, 98);
-        this.lblTop.Name = "lblTop";
-        this.lblTop.Size = new System.Drawing.Size(91, 19);
-        this.lblTop.TabIndex = 10;
-        this.lblTop.Text = "En iyi 5 skor";
+        lblTop.AutoSize = true;
+        lblTop.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+        lblTop.Location = new Point(263, 131);
+        lblTop.Name = "lblTop";
+        lblTop.Size = new Size(107, 23);
+        lblTop.TabIndex = 10;
+        lblTop.Text = "En iyi 5 skor";
         // 
         // lblLegend
         // 
-        this.lblLegend.AutoSize = true;
-        this.lblLegend.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-        this.lblLegend.Location = new System.Drawing.Point(230, 10);
-        this.lblLegend.Name = "lblLegend";
-        this.lblLegend.Size = new System.Drawing.Size(283, 15);
-        this.lblLegend.TabIndex = 11;
-        this.lblLegend.Text = "Renkler: Yeşil=doğru yer | Mavi=doğru rakam yanlış yer | Sarı=fazla tekrar | Kırmızı=yok";
+        lblLegend.AutoSize = true;
+        lblLegend.Font = new Font("Segoe UI", 9F);
+        lblLegend.Location = new Point(263, 13);
+        lblLegend.Name = "lblLegend";
+        lblLegend.Size = new Size(584, 20);
+        lblLegend.TabIndex = 11;
+        lblLegend.Text = "Renkler: Yeşil=doğru yer | Mavi=doğru rakam yanlış yer | Sarı=fazla tekrar | Kırmızı=yok";
+        // 
+        // klaviye1
+        // 
+        klaviye1.Location = new Point(3, 3);
+        klaviye1.Name = "klaviye1";
+        klaviye1.Size = new Size(63, 42);
+        klaviye1.TabIndex = 0;
+        klaviye1.Text = "1";
+        klaviye1.UseVisualStyleBackColor = true;
         // 
         // MainForm
         // 
-        this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
-        this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-        this.ClientSize = new System.Drawing.Size(524, 461);
-        this.Controls.Add(this.lblLegend);
-        this.Controls.Add(this.lblTop);
-        this.Controls.Add(this.listScores);
-        this.Controls.Add(this.panelFeedback);
-        this.Controls.Add(this.btnClear);
-        this.Controls.Add(this.btnBack);
-        this.Controls.Add(this.panelKeypad);
-        this.Controls.Add(this.btnSubmit);
-        this.Controls.Add(this.txtGuess);
-        this.Controls.Add(this.lblSecret);
-        this.Controls.Add(this.grpDifficulty);
-        this.Controls.Add(this.lblUser);
-        this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
-        this.MaximizeBox = false;
-        this.Name = "MainForm";
-        this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-        this.Text = "Sayı Tahmin Oyunu";
-        this.AcceptButton = this.btnSubmit;
-        this.Load += new System.EventHandler(this.MainForm_Load);
-        this.grpDifficulty.ResumeLayout(false);
-        this.grpDifficulty.PerformLayout();
-        this.ResumeLayout(false);
-        this.PerformLayout();
+        AcceptButton = btnSubmit;
+        AutoScaleDimensions = new SizeF(8F, 20F);
+        AutoScaleMode = AutoScaleMode.Font;
+        ClientSize = new Size(599, 615);
+        Controls.Add(lblLegend);
+        Controls.Add(lblTop);
+        Controls.Add(listScores);
+        Controls.Add(panelFeedback);
+        Controls.Add(btnClear);
+        Controls.Add(btnBack);
+        Controls.Add(panelKeypad);
+        Controls.Add(btnSubmit);
+        Controls.Add(txtGuess);
+        Controls.Add(lblSecret);
+        Controls.Add(grpDifficulty);
+        Controls.Add(lblUser);
+        FormBorderStyle = FormBorderStyle.FixedDialog;
+        Margin = new Padding(3, 4, 3, 4);
+        MaximizeBox = false;
+        Name = "MainForm";
+        StartPosition = FormStartPosition.CenterScreen;
+        Text = "Sayı Tahmin Oyunu";
+        Load += MainForm_Load;
+        grpDifficulty.ResumeLayout(false);
+        grpDifficulty.PerformLayout();
+        panelKeypad.ResumeLayout(false);
+        ResumeLayout(false);
+        PerformLayout();
 
         // dynamic keypad (10 buton)
-        this.panelKeypad.WrapContents = true;
-        this.panelKeypad.FlowDirection = System.Windows.Forms.FlowDirection.LeftToRight;
-        for (int i = 0; i <= 9; i++)
-        {
-            var btn = new System.Windows.Forms.Button
-            {
-                Text = i.ToString(),
-                Width = 60,
-                Height = 40,
-                Margin = new System.Windows.Forms.Padding(5),
-                BackColor = System.Drawing.Color.FromArgb(240, 240, 240)
-            };
-            btn.Click += new System.EventHandler(this.DigitClick);
-            this.panelKeypad.Controls.Add(btn);
-        }
+        //this.panelKeypad.WrapContents = true;
+        //this.panelKeypad.FlowDirection = System.Windows.Forms.FlowDirection.LeftToRight;
+        //for (int i = 0; i <= 9; i++)
+        //{
+        //    var btn = new System.Windows.Forms.Button
+        //    {
+        //        Text = i.ToString(),
+        //        Width = 60,
+        //        Height = 40,
+        //        Margin = new System.Windows.Forms.Padding(5),
+        //        BackColor = System.Drawing.Color.FromArgb(240, 240, 240)
+        //    };
+        //    btn.Click += new System.EventHandler(this.DigitClick);
+        //    this.panelKeypad.Controls.Add(btn);
+        //}
     }
 
     #endregion
@@ -288,5 +309,6 @@ partial class MainForm
     private System.Windows.Forms.ColumnHeader colTime;
     private System.Windows.Forms.Label lblTop;
     private System.Windows.Forms.Label lblLegend;
+    private Button klaviye1;
 }
 

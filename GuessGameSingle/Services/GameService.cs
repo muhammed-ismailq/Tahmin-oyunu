@@ -82,6 +82,7 @@ public class GameService
     }
 
     public TimeSpan Elapsed => _stopwatch.Elapsed;
+    public string CurrentSecret => _current?.Secret ?? "";
 
     private string GenerateSecret(int length)
     {

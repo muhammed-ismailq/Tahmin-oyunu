@@ -26,7 +26,7 @@ public class UserService
         var user = new User
         {
             Username = username,
-            PasswordHash = HashHelper.Sha256(password),
+            PasswordHash =password,
             Ad = ad,
             Soyad = soyad,
             Telefon = telefon,

@@ -38,7 +38,7 @@ public partial class MainForm : Form
         _gameService.Start(level);
         txtGuess.Text = string.Empty;
         panelFeedback.Controls.Clear();
-        lblSecret.Text = $"Hedef: {((int)level)} haneli";
+        lblSecret.Text = $"Hedef: {((int)level)} haneli ({_gameService.CurrentSecret})";
     }
 
     private void RefreshScores()
